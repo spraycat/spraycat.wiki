@@ -1,7 +1,10 @@
+# Python pip Install
 when using python  pip install autopy3-0.51.1-cp37-cp37m-win_amd64.whl , it shows "autopy3-0.51.1-cp37-cp37m-win_amd64.whl is not a supported wheel on this platform".
 
-Way to DISCOVER this:
-import pip._internal.pep425tags (AMD64)    #   import pip.pep425tags (Win32) 
+# Way to DISCOVER this:
+cmd to python shell
+python
+import pip._internal.pep425tags (AMD64)    #   import pip.pep425tags (Win32 system) 
 print(pip._intenal.peg425tags.get_supported()) 
 
 to get the pip install file names and versions. My system shows as below:
@@ -10,7 +13,7 @@ to get the pip install file names and versions. My system shows as below:
 
 Looks like the downloaded file name is not meeting the pip install requirements.
 
-TO RESOLVE the problem:
+# TO RESOLVE the problem:
 change the file name to autopy3-0.51.1-cp38-none-win_amd64.whl  
 
 Install Successfully.
